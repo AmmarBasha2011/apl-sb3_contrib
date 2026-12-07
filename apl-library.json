@@ -1,0 +1,20 @@
+{
+  "name": "sb3_contrib",
+  "package": "sb3_contrib",
+  "version": "1.0.0",
+  "title": "مكتبة sb3_contrib — مكتبة sb3_contrib للغة APL للغة APL",
+  "description": "مكتبة sb3_contrib للغة APL. كلمات عربية للغة APL تلف حزمة sb3_contrib.",
+  "entry": "sb3_contrib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sb3_contrib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sb3_contrib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sb3_contrib"
+}
